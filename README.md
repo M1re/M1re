@@ -43,12 +43,12 @@
 <a href="https://m1re.github.io/EngineeringVault"><img src="assets/fieldlog-head.svg" alt="Latest entries from the Engineering Vault" width="100%"/></a>
 
 <!-- FIELD-LOG:START -->
-<a href="https://m1re.github.io/EngineeringVault/Programming/CSharp/Nullable-Reference-Types"><img src="https://raw.githubusercontent.com/M1re/M1re/output/fieldlog-1.svg" alt="2026-12-07 Nullable Reference Types" width="100%"/></a>
-<a href="https://m1re.github.io/EngineeringVault/Programming/CSharp/Generics"><img src="https://raw.githubusercontent.com/M1re/M1re/output/fieldlog-2.svg" alt="2026-12-06 Generics" width="100%"/></a>
-<a href="https://m1re.github.io/EngineeringVault/Programming/CSharp/Records"><img src="https://raw.githubusercontent.com/M1re/M1re/output/fieldlog-3.svg" alt="2026-12-06 Records" width="100%"/></a>
-<a href="https://m1re.github.io/EngineeringVault/Programming/CSharp/Classes-and-Structs"><img src="https://raw.githubusercontent.com/M1re/M1re/output/fieldlog-4.svg" alt="2026-12-06 Classes and Structs" width="100%"/></a>
-<a href="https://m1re.github.io/EngineeringVault/Programming/CSharp/Interfaces-vs-Abstract-Classes"><img src="https://raw.githubusercontent.com/M1re/M1re/output/fieldlog-5.svg" alt="2026-12-06 Interfaces vs Abstract Classes" width="100%"/></a>
-<a href="https://m1re.github.io/EngineeringVault/Programming/CSharp/Inheritance-and-Polymorphism"><img src="https://raw.githubusercontent.com/M1re/M1re/output/fieldlog-6.svg" alt="2026-12-06 Inheritance and Polymorphism" width="100%"/></a>
+<a href="https://m1re.github.io/EngineeringVault/AI-and-ML/Evaluation/LLM-Benchmarks"><img src="https://raw.githubusercontent.com/M1re/M1re/output/fieldlog-1.svg" alt="2026-12-08 LLM Benchmarks" width="100%"/></a>
+<a href="https://m1re.github.io/EngineeringVault/AI-and-ML/Evaluation/LLM-Evaluation"><img src="https://raw.githubusercontent.com/M1re/M1re/output/fieldlog-2.svg" alt="2026-12-08 LLM Evaluation" width="100%"/></a>
+<a href="https://m1re.github.io/EngineeringVault/AI-and-ML/Evaluation/LLM-as-a-Judge"><img src="https://raw.githubusercontent.com/M1re/M1re/output/fieldlog-3.svg" alt="2026-12-08 LLM-as-a-Judge" width="100%"/></a>
+<a href="https://m1re.github.io/EngineeringVault/AI-and-ML/Evaluation/Retrieval-Metrics"><img src="https://raw.githubusercontent.com/M1re/M1re/output/fieldlog-4.svg" alt="2026-12-08 Retrieval Metrics" width="100%"/></a>
+<a href="https://m1re.github.io/EngineeringVault/AI-and-ML/LLM/AI-Agents"><img src="https://raw.githubusercontent.com/M1re/M1re/output/fieldlog-5.svg" alt="2026-12-08 AI Agents" width="100%"/></a>
+<a href="https://m1re.github.io/EngineeringVault/AI-and-ML/LLM/Agent-Frameworks"><img src="https://raw.githubusercontent.com/M1re/M1re/output/fieldlog-6.svg" alt="2026-12-08 Agent Frameworks" width="100%"/></a>
 <!-- FIELD-LOG:END -->
 
 <img src="assets/div-tokens.svg" alt="06 // TOKEN BURN" width="100%"/>
