@@ -43,12 +43,12 @@
 <a href="https://m1re.github.io/EngineeringVault"><img src="assets/fieldlog-head.svg" alt="Latest entries from the Engineering Vault" width="100%"/></a>
 
 <!-- FIELD-LOG:START -->
-<a href="https://m1re.github.io/EngineeringVault/AI-and-ML/Retrieval/Full-Text-Search"><img src="https://raw.githubusercontent.com/M1re/M1re/output/fieldlog-1.svg" alt="2026-12-08 Full-Text Search" width="100%"/></a>
-<a href="https://m1re.github.io/EngineeringVault/AI-and-ML/Retrieval/Hybrid-Search"><img src="https://raw.githubusercontent.com/M1re/M1re/output/fieldlog-2.svg" alt="2026-12-08 Hybrid Search" width="100%"/></a>
-<a href="https://m1re.github.io/EngineeringVault/AI-and-ML/Retrieval/Ingestion-Pipeline"><img src="https://raw.githubusercontent.com/M1re/M1re/output/fieldlog-3.svg" alt="2026-12-08 Ingestion Pipeline" width="100%"/></a>
-<a href="https://m1re.github.io/EngineeringVault/Programming/CSharp/CSharp-Type-System"><img src="https://raw.githubusercontent.com/M1re/M1re/output/fieldlog-4.svg" alt="2026-12-08 C# Type System" width="100%"/></a>
-<a href="https://m1re.github.io/EngineeringVault/Programming/CSharp/Classes-and-Structs"><img src="https://raw.githubusercontent.com/M1re/M1re/output/fieldlog-5.svg" alt="2026-12-08 Classes and Structs" width="100%"/></a>
-<a href="https://m1re.github.io/EngineeringVault/Programming/CSharp/Const-vs-Readonly"><img src="https://raw.githubusercontent.com/M1re/M1re/output/fieldlog-6.svg" alt="2026-12-08 const vs readonly" width="100%"/></a>
+<a href="https://m1re.github.io/EngineeringVault/Architecture/ArchitectureStyles/Aggregates"><img src="https://raw.githubusercontent.com/M1re/M1re/output/fieldlog-1.svg" alt="2026-12-10 Aggregates" width="100%"/></a>
+<a href="https://m1re.github.io/EngineeringVault/Architecture/ArchitectureStyles/Architecture-Styles"><img src="https://raw.githubusercontent.com/M1re/M1re/output/fieldlog-2.svg" alt="2026-12-10 Architecture Styles" width="100%"/></a>
+<a href="https://m1re.github.io/EngineeringVault/Architecture/ArchitectureStyles/Bounded-Contexts"><img src="https://raw.githubusercontent.com/M1re/M1re/output/fieldlog-3.svg" alt="2026-12-10 Bounded Contexts" width="100%"/></a>
+<a href="https://m1re.github.io/EngineeringVault/Architecture/ArchitectureStyles/CQRS"><img src="https://raw.githubusercontent.com/M1re/M1re/output/fieldlog-4.svg" alt="2026-12-10 CQRS" width="100%"/></a>
+<a href="https://m1re.github.io/EngineeringVault/Architecture/ArchitectureStyles/Clean-Architecture"><img src="https://raw.githubusercontent.com/M1re/M1re/output/fieldlog-5.svg" alt="2026-12-10 Clean Architecture" width="100%"/></a>
+<a href="https://m1re.github.io/EngineeringVault/Architecture/ArchitectureStyles/Domain-Events"><img src="https://raw.githubusercontent.com/M1re/M1re/output/fieldlog-6.svg" alt="2026-12-10 Domain Events" width="100%"/></a>
 <!-- FIELD-LOG:END -->
 
 <img src="assets/div-tokens.svg" alt="06 // TOKEN BURN" width="100%"/>
