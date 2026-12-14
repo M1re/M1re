@@ -43,12 +43,12 @@
 <a href="https://m1re.github.io/EngineeringVault"><img src="assets/fieldlog-head.svg" alt="Latest entries from the Engineering Vault" width="100%"/></a>
 
 <!-- FIELD-LOG:START -->
-<a href="https://m1re.github.io/EngineeringVault/Architecture/ArchitectureStyles/Aggregates"><img src="https://raw.githubusercontent.com/M1re/M1re/output/fieldlog-1.svg" alt="2026-12-10 Aggregates" width="100%"/></a>
-<a href="https://m1re.github.io/EngineeringVault/Architecture/ArchitectureStyles/Architecture-Styles"><img src="https://raw.githubusercontent.com/M1re/M1re/output/fieldlog-2.svg" alt="2026-12-10 Architecture Styles" width="100%"/></a>
-<a href="https://m1re.github.io/EngineeringVault/Architecture/ArchitectureStyles/Bounded-Contexts"><img src="https://raw.githubusercontent.com/M1re/M1re/output/fieldlog-3.svg" alt="2026-12-10 Bounded Contexts" width="100%"/></a>
-<a href="https://m1re.github.io/EngineeringVault/Architecture/ArchitectureStyles/CQRS"><img src="https://raw.githubusercontent.com/M1re/M1re/output/fieldlog-4.svg" alt="2026-12-10 CQRS" width="100%"/></a>
-<a href="https://m1re.github.io/EngineeringVault/Architecture/ArchitectureStyles/Clean-Architecture"><img src="https://raw.githubusercontent.com/M1re/M1re/output/fieldlog-5.svg" alt="2026-12-10 Clean Architecture" width="100%"/></a>
-<a href="https://m1re.github.io/EngineeringVault/Architecture/ArchitectureStyles/Domain-Events"><img src="https://raw.githubusercontent.com/M1re/M1re/output/fieldlog-6.svg" alt="2026-12-10 Domain Events" width="100%"/></a>
+<a href="https://m1re.github.io/EngineeringVault/AI-and-ML/LLM/LLM-Operations"><img src="https://raw.githubusercontent.com/M1re/M1re/output/fieldlog-1.svg" alt="2026-12-14 LLM Operations" width="100%"/></a>
+<a href="https://m1re.github.io/EngineeringVault/AI-and-ML/LLM/Model-Adaptation"><img src="https://raw.githubusercontent.com/M1re/M1re/output/fieldlog-2.svg" alt="2026-12-14 Model Adaptation" width="100%"/></a>
+<a href="https://m1re.github.io/EngineeringVault/AI-and-ML/LLM/Model-Context-Protocol"><img src="https://raw.githubusercontent.com/M1re/M1re/output/fieldlog-3.svg" alt="2026-12-14 Model Context Protocol" width="100%"/></a>
+<a href="https://m1re.github.io/EngineeringVault/AI-and-ML/LLM/Sampling"><img src="https://raw.githubusercontent.com/M1re/M1re/output/fieldlog-4.svg" alt="2026-12-14 Sampling" width="100%"/></a>
+<a href="https://m1re.github.io/EngineeringVault/AI-and-ML/Recommendations/Recommender-Systems"><img src="https://raw.githubusercontent.com/M1re/M1re/output/fieldlog-5.svg" alt="2026-12-14 Recommender Systems" width="100%"/></a>
+<a href="https://m1re.github.io/EngineeringVault/Data-Persistence/RelationalDatabases/Data-Modification"><img src="https://raw.githubusercontent.com/M1re/M1re/output/fieldlog-6.svg" alt="2026-12-14 Data Modification" width="100%"/></a>
 <!-- FIELD-LOG:END -->
 
 <img src="assets/div-tokens.svg" alt="06 // TOKEN BURN" width="100%"/>
