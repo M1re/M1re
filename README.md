@@ -43,12 +43,12 @@
 <a href="https://m1re.github.io/EngineeringVault"><img src="assets/fieldlog-head.svg" alt="Latest entries from the Engineering Vault" width="100%"/></a>
 
 <!-- FIELD-LOG:START -->
-<a href="https://m1re.github.io/EngineeringVault/AI-and-ML/Evaluation/LLM-Benchmarks"><img src="https://raw.githubusercontent.com/M1re/M1re/output/fieldlog-1.svg" alt="2026-12-20 LLM Benchmarks" width="100%"/></a>
-<a href="https://m1re.github.io/EngineeringVault/AI-and-ML/Evaluation/LLM-Evaluation"><img src="https://raw.githubusercontent.com/M1re/M1re/output/fieldlog-2.svg" alt="2026-12-20 LLM Evaluation" width="100%"/></a>
-<a href="https://m1re.github.io/EngineeringVault/AI-and-ML/Evaluation/LLM-as-a-Judge"><img src="https://raw.githubusercontent.com/M1re/M1re/output/fieldlog-3.svg" alt="2026-12-20 LLM-as-a-Judge" width="100%"/></a>
-<a href="https://m1re.github.io/EngineeringVault/AI-and-ML/Evaluation/Retrieval-Metrics"><img src="https://raw.githubusercontent.com/M1re/M1re/output/fieldlog-4.svg" alt="2026-12-20 Retrieval Metrics" width="100%"/></a>
-<a href="https://m1re.github.io/EngineeringVault/AI-and-ML/LLM/AI-Agents"><img src="https://raw.githubusercontent.com/M1re/M1re/output/fieldlog-5.svg" alt="2026-12-20 AI Agents" width="100%"/></a>
-<a href="https://m1re.github.io/EngineeringVault/AI-and-ML/LLM/Agent-Frameworks"><img src="https://raw.githubusercontent.com/M1re/M1re/output/fieldlog-6.svg" alt="2026-12-20 Agent Frameworks" width="100%"/></a>
+<a href="https://m1re.github.io/EngineeringVault/Programming/DotNet/Dependency-Injection"><img src="https://raw.githubusercontent.com/M1re/M1re/output/fieldlog-1.svg" alt="2026-12-21 Dependency Injection" width="100%"/></a>
+<a href="https://m1re.github.io/EngineeringVault/AI-and-ML/Evaluation/LLM-Benchmarks"><img src="https://raw.githubusercontent.com/M1re/M1re/output/fieldlog-2.svg" alt="2026-12-20 LLM Benchmarks" width="100%"/></a>
+<a href="https://m1re.github.io/EngineeringVault/AI-and-ML/Evaluation/LLM-Evaluation"><img src="https://raw.githubusercontent.com/M1re/M1re/output/fieldlog-3.svg" alt="2026-12-20 LLM Evaluation" width="100%"/></a>
+<a href="https://m1re.github.io/EngineeringVault/AI-and-ML/Evaluation/LLM-as-a-Judge"><img src="https://raw.githubusercontent.com/M1re/M1re/output/fieldlog-4.svg" alt="2026-12-20 LLM-as-a-Judge" width="100%"/></a>
+<a href="https://m1re.github.io/EngineeringVault/AI-and-ML/Evaluation/Retrieval-Metrics"><img src="https://raw.githubusercontent.com/M1re/M1re/output/fieldlog-5.svg" alt="2026-12-20 Retrieval Metrics" width="100%"/></a>
+<a href="https://m1re.github.io/EngineeringVault/AI-and-ML/LLM/AI-Agents"><img src="https://raw.githubusercontent.com/M1re/M1re/output/fieldlog-6.svg" alt="2026-12-20 AI Agents" width="100%"/></a>
 <!-- FIELD-LOG:END -->
 
 <img src="assets/div-tokens.svg" alt="06 // TOKEN BURN" width="100%"/>
